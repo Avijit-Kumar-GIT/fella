@@ -54,24 +54,24 @@
 		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch"
 	},
 	"devDependencies": {
-		"@playwright/test": "^1.64.1",
+		"@playwright/test": "^1.66.1",
 		"@sveltejs/adapter-static": "^3.0.10",
 		"@sveltejs/kit": "^2.63.0",
-		"@sveltejs/vite-plugin-svelte": "^7.3.1",
-		"@tailwindcss/vite": "^4.3.3",
+		"@sveltejs/vite-plugin-svelte": "^7.3.3",
+		"@tailwindcss/vite": "^4.3.5",
 		"@types/d3-scale": "^4.0.9",
 		"@types/d3-shape": "^3.2.0",
-		"bits-ui": "^2.20.0",
+		"bits-ui": "^2.24.3",
 		"clsx": "^2.1.1",
 		"electron": "44.5.1",
 		"electron-builder": "26.18.0",
-		"svelte": "^5.57.2",
-		"svelte-check": "^4.7.7",
-		"tailwind-merge": "^3.7.0",
+		"svelte": "^5.63.0",
+		"svelte-check": "^4.8.1",
+		"tailwind-merge": "^3.7.3",
 		"tailwind-variants": "^3.3.1",
-		"tailwindcss": "^4.3.3",
+		"tailwindcss": "^4.3.5",
 		"typescript": "^6.0.3",
-		"vite": "^8.3.5"
+		"vite": "^8.4.5"
 	},
 	"build": {
 		"appId": "dev.fella.app",
@@ -139,15 +139,15 @@
 		}
 	},
 	"dependencies": {
-		"@json-render/core": "0.21.1",
-		"@json-render/svelte": "0.21.1",
-		"@lucide/svelte": "^1.61.0",
-		"d3-scale": "^4.0.2",
-		"d3-shape": "^3.2.0",
+		"@json-render/core": "0.24.0",
+		"@json-render/svelte": "0.24.0",
+		"@lucide/svelte": "^1.94.0",
+		"d3-scale": "^4.0.3",
+		"d3-shape": "^3.2.1",
 		"html-to-image": "^1.11.13",
-		"marked": "^18.1.1",
-		"vega": "6.4.0",
-		"vega-interpreter": "2.3.2",
+		"marked": "^18.4.2",
+		"vega": "6.4.3",
+		"vega-interpreter": "2.3.3",
 		"vega-lite": "6.5.0",
 		"zod": "4.6.7"
 	}
